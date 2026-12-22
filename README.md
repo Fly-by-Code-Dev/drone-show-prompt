@@ -3,6 +3,12 @@
 One prompt. An AI assistant that can run Python writes the simulation, draws every frame, makes the sound and gives you an MP4 for Instagram Reels, YouTube or a feed post.
 Made by [@fly.by.code](https://www.instagram.com/fly.by.code).
 
+## Watch the video
+
+[![Preview: 300 drones form a tree, Santa's sleigh and MERRY CHRISTMAS](preview.gif)](christmas-drone-show.mp4)
+
+Click the preview to watch the full video with sound (32 s): [christmas-drone-show.mp4](christmas-drone-show.mp4).
+
 ## How to use it
 
 1. Open an AI assistant that can run Python and give you files, for example Claude with code execution turned on, or Claude Code on your computer.
