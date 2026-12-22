@@ -5,9 +5,9 @@ Made by [@fly.by.code](https://www.instagram.com/fly.by.code).
 
 ## Watch the video
 
-[![Preview: 300 drones form a tree, Santa's sleigh and MERRY CHRISTMAS](preview.gif)](christmas-drone-show.mp4)
+[![Preview: 300 drones form a tree, Santa's sleigh and MERRY CHRISTMAS](preview.gif)](https://cdn.jsdelivr.net/gh/Fly-by-Code-Dev/drone-show-prompt@main/christmas-drone-show.mp4)
 
-Click the preview to watch the full video with sound (32 s): [christmas-drone-show.mp4](christmas-drone-show.mp4).
+[**▶ Watch the full video with sound (32 s)**](https://cdn.jsdelivr.net/gh/Fly-by-Code-Dev/drone-show-prompt@main/christmas-drone-show.mp4) or [download it](https://github.com/Fly-by-Code-Dev/drone-show-prompt/raw/main/christmas-drone-show.mp4).
 
 ## How to use it
 
